@@ -1,5 +1,5 @@
 # Ktel Transit
 
-* **[ktel-transit](https://github.com/ktel-transit/ktel-transit)** — Flutter mobile app
-* **[ktel-transit-gtfs](https://github.com/ktel-transit/ktel-transit-gtfs)** — GTFS data repository & manifest
-* **[ktel-transit-scraper](https://github.com/ktel-transit/ktel-transit-scraper)** — Automated GTFS scraper *(coming soon)*
+* **[ktel-transit](https://github.com/ktel-transit/ktel-transit)** - Flutter mobile app
+* **[ktel-transit-gtfs](https://github.com/ktel-transit/ktel-transit-gtfs)** - GTFS data repository & manifest
+* **[ktel-transit-scraper](https://github.com/ktel-transit/ktel-transit-scraper)** - Automated GTFS scraper *(coming soon)*
